@@ -1,0 +1,8 @@
+langchain
+langchain-core
+langchain-ollama
+langchain-huggingface
+langgraph
+pydantic
+transformers
+IPython
